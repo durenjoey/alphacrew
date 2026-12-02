@@ -227,7 +227,7 @@ Rules for every step: do one step, run `npm run check`, show Joey the page at 39
 
 ### Step 7. Who and receipts
 
-- "Who" block with the link to `https://www.linkedin.com/in/joeduren/`.
+- "Who" block with the link to `https://www.linkedin.com/in/joeyduren/`.
 - Partners and supporters: the 27 organizations in the reference section as a plain list, linked where an official page is known.
 - Crew: the people the posts name.
 - Press: the live article and its DVIDS copy. Add a link to the Alpha CREW Facebook page.

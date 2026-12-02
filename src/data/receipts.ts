@@ -16,7 +16,7 @@ export const founders = "The Duren family founded Alpha CREW.";
 // The one personal link on the page. It sits in the footer.
 export const linkedIn = {
   text: "Joey Duren on LinkedIn",
-  url: "https://www.linkedin.com/in/joeduren/",
+  url: "https://www.linkedin.com/in/joeyduren/",
 };
 
 // The 27 organizations the posts name.

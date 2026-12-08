@@ -111,6 +111,12 @@ export default function Home() {
           <div className="text-xs text-zinc-400 mt-6">
             &copy; 2017&ndash;2026 Alpha CREW
           </div>
+          <div className="text-xs text-zinc-400 mt-2">
+            Website by Joey Duren, founder of{" "}
+            <a href="https://www.constructioncopilot.com" target="_blank" rel="noopener" className="underline hover:text-white">
+              Construction Copilot
+            </a>
+          </div>
         </div>
       </footer>
 

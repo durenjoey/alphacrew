@@ -101,10 +101,10 @@ export default function Home() {
               {linkedIn.text}
             </a>
             <a
-              href="mailto:contact@constructioncopilot.com"
+              href="mailto:jduren@weighanchor.com"
               className="inline-block py-1 text-base text-amber-300 underline underline-offset-4 hover:text-amber-200 transition-colors"
             >
-              contact@constructioncopilot.com
+              jduren@weighanchor.com
             </a>
           </p>
 
